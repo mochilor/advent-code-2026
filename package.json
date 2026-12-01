@@ -1,0 +1,44 @@
+{
+  "name": "advent-code-2025",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "test": "jest",
+    "build1": "parcel build src/01/index.ts && cd dist && node index.js",
+    "build2": "parcel build src/02/index.ts && cd dist && node index.js",
+    "build3": "parcel build src/03/index.ts && cd dist && node index.js",
+    "build4": "parcel build src/04/index.ts && cd dist && node index.js",
+    "build5": "parcel build src/05/index.ts && cd dist && node index.js",
+    "build6": "parcel build src/06/index.ts && cd dist && node index.js",
+    "build7": "parcel build src/07/index.ts && cd dist && node index.js",
+    "build8": "parcel build src/08/index.ts && cd dist && node index.js",
+    "build9": "parcel build src/09/index.ts && cd dist && node index.js",
+    "build10": "parcel build src/10/index.ts && cd dist && node index.js"
+  },
+  "author": "Diego Altamirano",
+  "license": "ISC",
+  "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "@babel/preset-typescript": "^7.28.5",
+    "@types/jest": "^30.0.0",
+    "@typescript-eslint/eslint-plugin": "^7.18.0",
+    "@typescript-eslint/parser": "^7.18.0",
+    "babel-jest": "^29.7.0",
+    "eslint": "^8.57.1",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-config-airbnb-typescript": "^18.0.0",
+    "eslint-plugin-import": "^2.32.0",
+    "jest": "^29.7.0",
+    "parcel": "^2.16.1",
+    "parcel-reporter-static-files-copy": "^1.5.3",
+    "typescript": "^5.9.3"
+  },
+  "staticFiles": {
+    "staticPath": "inputs"
+  },
+  "type": "module",
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+}

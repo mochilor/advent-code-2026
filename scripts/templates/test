@@ -1,0 +1,8 @@
+import puzzle1 from '../src/$PADDED_DAY/puzzle1';
+import puzzle2 from '../src/$PADDED_DAY/puzzle2';
+
+test('Example input', () => {
+  const input = '';
+  expect(puzzle1(input)).toBe(0);
+  expect(puzzle2(input)).toBe(0);
+});
