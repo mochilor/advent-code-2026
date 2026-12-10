@@ -82,7 +82,7 @@ console.log('And package.json file was adjusted to include the new day!')
 console.log(`You can run it with \`npm run build${day}\``)
 console.log('');
 console.log('Next steps:');
-console.log(`- Get the puzzle data from https://adventofcode.com/2025/day/${day}/input`);
+console.log(`- Get the puzzle data from https://adventofcode.com/2026/day/${day}/input`);
 console.log(`- Paste it into the file ${puzzleDataFile}`);
 console.log(`- Adjust the test file ${destinationTestFile}`)
 console.log(`- Solve the puzzle! 🧩`)
